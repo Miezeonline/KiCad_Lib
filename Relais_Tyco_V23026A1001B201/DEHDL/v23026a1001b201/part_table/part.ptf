@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'V23026A1001B201'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET";
+{========================================================================================}
+ "TE Connectivity", "V23026A1001B201" (!) = "", "DIPS508W51P508L1300H710Q6P", "Other", "655-V23026A1001B201", "https://www.mouser.co.uk/ProductDetail/TE-Connectivity-PB/V23026A1001B201?qs=7QomnyYyMCLLeJuvYnUflQ%3D%3D", "RELAY P1 5V CC SPDT PCB Mount Non-Latching Relay Through Hole, 5V dc", "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/5d0f8ff9865e7781bf7896c6b4b102e5.pdf"
+END_PART
+
+END.

@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '61301811121'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Wurth Elektronik", "61301811121" (!) = "", "HDRV18W95P0X254_1X18_4572X254X869P", "Header, Vertical", "710-61301811121", "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/61301811121?qs=PhR8RmCirEayArIIpTcsow%3D%3D", "Wurth Elektronik WR-PHD Series, Series Number 6130, 2.54mm Pitch 18 Way 1 Row Straight PCB Header, Solder Termination", "http://katalog.we-online.de/em/datasheet/6130xx11121.pdf", "8.69 mm"
+END_PART
+
+END.

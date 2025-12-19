@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '825433_4'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "TE Connectivity", "825433-4" (!) = "", "HDRV4W63P0X254_1X4_1016X250X950P", "Header, Vertical", "571-825433-4", "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/825433-4?qs=Yxch5oR%2FTsPiAWTFEfZxnA%3D%3D", "AMP - TE CONNECTIVITY - 825433-4 - HEADER, 1ROW, 4WAY", "https://componentsearchengine.com/Datasheets/2/825433-4.pdf", "9.5 mm"
+END_PART
+
+END.

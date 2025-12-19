@@ -1,0 +1,9 @@
+Manufacturer=Würth Elektronik
+PartNumber=61300311121
+PartCategory=Connector
+PackageCategory=Header, Vertical
+PinCount=3
+Version=2.1
+Released=2017-02-23 03:05:55
+Downloaded=2022-01-04 21:02:04
+3D=Y

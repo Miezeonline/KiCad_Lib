@@ -1,0 +1,9 @@
+Manufacturer=RAFI
+PartNumber=1.14.100.503/0000
+PartCategory=Switch
+PackageCategory=Other
+PinCount=4
+Version=2.1
+Released=2019-04-05 12:17:20
+Downloaded=2022-12-10 20:52:44
+3D=Y

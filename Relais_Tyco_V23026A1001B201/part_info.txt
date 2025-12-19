@@ -1,0 +1,9 @@
+Manufacturer=TE Connectivity
+PartNumber=V23026A1001B201
+PartCategory=Integrated Circuit
+PackageCategory=Other
+PinCount=6
+Version=1.1
+Released=2015-07-14 11:59:03
+Downloaded=2022-01-14 20:56:09
+3D=N

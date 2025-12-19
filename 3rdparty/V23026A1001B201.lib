@@ -1,0 +1,27 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model V23026A1001B201
+#/193446/120545/2.49/6/3/Integrated Circuit
+DEF V23026A1001B201 IC 0 30 Y Y 1 F N
+F0 "IC" 750 300 50 H V L CNN
+F1 "V23026A1001B201" 750 200 50 H V L CNN
+F2 "DIPS508W51P508L1300H710Q6P" 750 100 50 H I L CNN
+F3 "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/5d0f8ff9865e7781bf7896c6b4b102e5.pdf" 750 0 50 H I L CNN
+F4 "RELAY P1 5V CC SPDT PCB Mount Non-Latching Relay Through Hole, 5V dc" 750 -100 50 H I L CNN "Description"
+F5 "" 750 -200 50 H I L CNN "Height"
+F6 "655-V23026A1001B201" 750 -300 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/TE-Connectivity-PB/V23026A1001B201?qs=7QomnyYyMCLLeJuvYnUflQ%3D%3D" 750 -400 50 H I L CNN "Mouser Price/Stock"
+F8 "TE Connectivity" 750 -500 50 H I L CNN "Manufacturer_Name"
+F9 "V23026A1001B201" 750 -600 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X 1 1 0 0 200 R 50 50 0 0 P
+X 3 3 0 -100 200 R 50 50 0 0 P
+X 5 5 0 -200 200 R 50 50 0 0 P
+X 6 6 900 -200 200 L 50 50 0 0 P
+X 8 8 900 -100 200 L 50 50 0 0 P
+X 10 10 900 0 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 700 100 700 -300 200 -300 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

@@ -1,0 +1,16 @@
+.102976-5 :1 ;Headers & Wire Housings 5P HEADER GOLD 30u single row
+"1029765"
+*STM J
+*NGS
+*PLB 1="1" 2="2" 3="3" 4="4" 5="5"
+*MXP 5
+*DFN 102976-5
+~!Mouser Part Number (571-1029765)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/TE-Connectivity/102976-5?qs=X1mjqRbeMc5U8f%2F6lEB6Vw%3D%3D)
+~!Manufacturer_Name (TE Connectivity)
+~!Manufacturer_Part_Number (102976-5)
+~!Link Datasheet (https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Customer+Drawing%7F102976%7FH%7Fpdf%7FEnglish%7FENG_CD_102976_H_baseFilename.pdf%7F102976-5)
+~!Height (10.4394mm)
+~!3D_Model (102976-5)
+"102976-5"
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 

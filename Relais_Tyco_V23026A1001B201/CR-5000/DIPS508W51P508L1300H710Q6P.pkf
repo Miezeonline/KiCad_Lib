@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "DIPS508W51P508L1300H710Q6P"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "DIPS508W51P508L1300H710Q6P")
+        (spec "default")
+    )
+)

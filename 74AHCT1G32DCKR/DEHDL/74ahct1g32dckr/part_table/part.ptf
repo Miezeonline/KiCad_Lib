@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '74AHCT1G32DCKR'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "74AHCT1G32DCKR" (!) = "", "SOT65P210X110-5N", "SOT23 (5-Pin)", "", "", "Texas Instruments 74AHCT1G32DCKR, OR 2 Input OR, 4.5  5.5 V, 5-Pin SC-70", "http://www.ti.com/lit/ds/symlink/sn74ahct1g32.pdf?ts=1588317686012", "1.1 mm"
+END_PART
+
+END.

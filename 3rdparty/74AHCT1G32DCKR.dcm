@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 74AHCT1G32DCKR
+D Texas Instruments 74AHCT1G32DCKR, OR 2 Input OR, 4.5  5.5 V, 5-Pin SC-70
+K
+F http://www.ti.com/lit/ds/symlink/sn74ahct1g32.pdf?ts=1588317686012
+$ENDCMP
+#
+#End Doc Library

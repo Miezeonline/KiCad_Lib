@@ -1,0 +1,33 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NE555DR
+D Single Precision Timer
+K
+F http://www.ti.com/lit/ds/symlink/ne555.pdf
+$ENDCMP
+#
+$CMP BCR420UFD-7
+D Linear LED Driver 200mA 40V U-DFN2020-6
+K
+F https://www.diodes.com//assets/Datasheets/BCR420UFD-BCR421UFD2.pdf
+$ENDCMP
+#
+$CMP KW_DELPS2.RA-MIPI-FK0PM0-S4W5
+D High Power LEDs - White TOPLED E 1608 2.6 V 
+K
+F https://dammedia.osram.info/media/resource/hires/osram-dam-8602125/KW%20DELPS2.RA%20specified%20at%200.5%20mA_EN.pdf
+$ENDCMP
+#
+$CMP LMC555CMX
+D Standard Timer Single -40C 85C 8-Pin SOIC T/R
+K
+F https://www.ti.com/lit/ds/symlink/lmc555.pdf?ts=1600257952630&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fdocs%252Funiversalsearch.tsp%253FsearchTerm%253DLMC555CMX
+$ENDCMP
+#
+$CMP PMEG3010ER
+D Diode, NXP, PMEG3010ER NXP PMEG3010ER, SMT Schottky Diode, 30V 1A, 2-Pin SOD-123
+K
+F https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-NXP/DSANXP010004875.pdf
+$ENDCMP
+#
+#End Doc Library

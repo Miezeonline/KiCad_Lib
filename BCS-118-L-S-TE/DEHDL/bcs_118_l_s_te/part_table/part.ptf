@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'BCS_118_L_S_TE'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET";
+{========================================================================================}
+ "SAMTEC", "BCS-118-L-S-TE" (!) = "", "BCS-118-XXX-S-TE", "Other", "200-BCS118LSTE", "https://www.mouser.co.uk/ProductDetail/Samtec/BCS-118-L-S-TE?qs=0lQeLiL1qyYKbNg92lMLFQ%3D%3D", "18 Position, Pass-Through Socket Strip, 0.100&quot; pitch, Top Entry", "http://suddendocs.samtec.com/prints/bcs-1xx-xxx-x-xx-xxx-mkt.pdf"
+END_PART
+
+END.

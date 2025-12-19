@@ -1,0 +1,9 @@
+Manufacturer=TE Connectivity
+PartNumber=825433-4
+PartCategory=Connector
+PackageCategory=Header, Vertical
+PinCount=4
+Version=1.1
+Released=2017-06-12 12:32:52
+Downloaded=2022-01-06 16:39:55
+3D=Y

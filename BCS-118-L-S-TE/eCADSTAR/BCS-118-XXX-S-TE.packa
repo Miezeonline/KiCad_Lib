@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "BCS-118-L-S-TE"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-06-24-20:50:56)
+    (mountForm default
+        (footprintRef "BCS-118-XXX-S-TE")
+        (spec "System")
+    )
+)

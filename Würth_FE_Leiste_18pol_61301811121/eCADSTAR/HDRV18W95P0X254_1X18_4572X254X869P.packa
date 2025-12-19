@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "61301811121"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2020-12-22-07:07:16)
+    (mountForm default
+        (footprintRef "HDRV18W95P0X254_1X18_4572X254X869P")
+        (spec "System")
+    )
+)

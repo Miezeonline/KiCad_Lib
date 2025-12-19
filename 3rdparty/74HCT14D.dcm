@@ -1,0 +1,7 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 74HCT14D
+D 74HCT14D
+F https://assets.nexperia.com/documents/data-sheet/74HC_HCT14.pdf
+$ENDCMP
+# end doc library

@@ -1,0 +1,20 @@
+.PS2801C-4-F3-A :1 ;NEC - PS2801C-4-F3-A - OPTOCOUPLER, 4X TR O/P, SSOP-16
+SOIC127P700X230-16N
+*STM IC
+*NGS
+*PLB 1="ANODE_1" 2="CATHODE_1" 3="ANODE_2" 4="CATHODE_2" 5="ANODE_3" 6="CATHODE_3" 7="ANODE_4" 8="CATHODE_4" 9="EMITTER_1" 10="COLLECTOR_1" 11="EMITTER_2" 12="COLLECTOR_2" 13="EMITTER_3" 14="COLLECTOR_3" 15="EMITTER_4" 16="COLLECTOR_4"
+*MXP 16
+*DFN PS2801C-4-F3-A
+~!Manufacturer_Name (NEC)
+~!Manufacturer_Part_Number (PS2801C-4-F3-A)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Mouser Testing Part Number (-)
+~!Mouser Testing Price/Stock (-)
+~!Link Datasheet (https://componentsearchengine.com/Datasheets/2/PS2801C-4-F3-A.pdf)
+~!Height (2.3mm)
+~!3D_Model (PS2801C-4-F3-A)
+PS2801C-4-F3-A
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 16.1!U 15.1!U 14.1!U 13.1!U 12.1!U 11.1!U 10.1!U 9.1!U 

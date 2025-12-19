@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP V23026A1001B201
+D RELAY P1 5V CC SPDT PCB Mount Non-Latching Relay Through Hole, 5V dc
+K
+F https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/5d0f8ff9865e7781bf7896c6b4b102e5.pdf
+$ENDCMP
+#
+#End Doc Library

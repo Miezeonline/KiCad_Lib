@@ -1,0 +1,9 @@
+Manufacturer=Phoenix Contact
+PartNumber=1727777
+PartCategory=Connector
+PackageCategory=Other
+PinCount=18
+Version=1.2
+Released=2022-01-03 12:47:35
+Downloaded=2022-01-04 20:28:53
+3D=Y

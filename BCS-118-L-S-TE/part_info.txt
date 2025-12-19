@@ -1,0 +1,9 @@
+Manufacturer=SAMTEC
+PartNumber=BCS-118-L-S-TE
+PartCategory=Connector
+PackageCategory=Other
+PinCount=18
+Version=1.1
+Released=2020-06-24 20:50:56
+Downloaded=2022-01-04 20:50:07
+3D=N

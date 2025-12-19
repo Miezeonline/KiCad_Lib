@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '102976_5'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "TE Connectivity", "102976-5" (!) = "", "1029765", "Other", "571-1029765", "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/102976-5?qs=X1mjqRbeMc5U8f%2F6lEB6Vw%3D%3D", "Headers & Wire Housings 5P HEADER GOLD 30u single row", "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Customer+Drawing%7F102976%7FH%7Fpdf%7FEnglish%7FENG_CD_102976_H_baseFilename.pdf%7F102976-5", "10.4394 mm"
+END_PART
+
+END.

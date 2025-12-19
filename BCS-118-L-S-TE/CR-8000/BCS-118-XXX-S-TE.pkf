@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "BCS-118-XXX-S-TE"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "BCS-118-XXX-S-TE")
+        (spec "default")
+    )
+)

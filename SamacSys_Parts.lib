@@ -1,0 +1,132 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model NE555DR
+#/6648/2/2.37/8/4/Integrated Circuit
+DEF NE555DR IC 0 30 Y Y 1 F N
+F0 "IC" 1050 600 50 H V L CNN
+F1 "NE555DR" 1050 500 50 H V L CNN
+F2 "SOIC127P600X175-8N" 1050 400 50 H I L CNN
+F3 "http://www.ti.com/lit/ds/symlink/ne555.pdf" 1050 300 50 H I L CNN
+F4 "Single Precision Timer" 1050 200 50 H I L CNN "Description"
+F5 "1.75" 1050 100 50 H I L CNN "Height"
+F6 "Texas Instruments" 1050 0 50 H I L CNN "Manufacturer_Name"
+F7 "NE555DR" 1050 -100 50 H I L CNN "Manufacturer_Part_Number"
+F8 "595-NE555DR" 1050 -200 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.com/Search/Refine.aspx?Keyword=595-NE555DR" 1050 -300 50 H I L CNN "Mouser Price/Stock"
+F10 "1218414" 1050 -400 50 H I L CNN "RS Part Number"
+F11 "http//uk.rs-online.com/web/p/products/1218414" 1050 -500 50 H I L CNN "RS Price/Stock"
+DRAW
+X GND 1 600 -1000 200 U 50 50 0 0 B
+X TRIG 2 0 -400 200 R 50 50 0 0 B
+X OUT 3 1200 -200 200 L 50 50 0 0 B
+X ~RESET 4 0 0 200 R 50 50 0 0 B
+X CONT 5 500 600 200 D 50 50 0 0 B
+X THRES 6 0 -300 200 R 50 50 0 0 B
+X DISCH 7 0 -100 200 R 50 50 0 0 B
+X VCC 8 700 600 200 D 50 50 0 0 B
+P 5 0 1 6 200 400 1000 400 1000 -800 200 -800 200 400 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model BCR420UFD-7
+#/675267/120545/2.50/7/2/Integrated Circuit
+DEF BCR420UFD-7 IC 0 30 Y Y 1 F N
+F0 "IC" 1050 300 50 H V L CNN
+F1 "BCR420UFD-7" 1050 200 50 H V L CNN
+F2 "AP2301SN7" 1050 100 50 H I L CNN
+F3 "https://www.diodes.com//assets/Datasheets/BCR420UFD-BCR421UFD2.pdf" 1050 0 50 H I L CNN
+F4 "Linear LED Driver 200mA 40V U-DFN2020-6" 1050 -100 50 H I L CNN "Description"
+F5 "0.63" 1050 -200 50 H I L CNN "Height"
+F6 "621-BCR420UFD-7" 1050 -300 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/BCR420UFD-7?qs=5666Nh5RPmYf%2Flo2mZKyZA%3D%3D" 1050 -400 50 H I L CNN "Mouser Price/Stock"
+F8 "Diodes Incorporated" 1050 -500 50 H I L CNN "Manufacturer_Name"
+F9 "BCR420UFD-7" 1050 -600 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X N/C_1 1 0 0 200 R 50 50 0 0 P
+X OUT 2 0 -100 200 R 50 50 0 0 P
+X N/C_2 3 0 -200 200 R 50 50 0 0 P
+X EN 4 0 -300 200 R 50 50 0 0 P
+X REXT 5 1200 0 200 L 50 50 0 0 P
+X GND 6 1200 -100 200 L 50 50 0 0 P
+X EP 7 1200 -200 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1000 100 1000 -400 200 -400 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model KW_DELPS2.RA-MIPI-FK0PM0-S4W5
+#/4887670/120545/2.50/2/3/LED
+DEF KW_DELPS2.RA-MIPI-FK0PM0-S4W5 LED 0 30 Y Y 1 F N
+F0 "LED" 500 350 50 H V L BNN
+F1 "KW_DELPS2.RA-MIPI-FK0PM0-S4W5" 500 250 50 H V L BNN
+F2 "KWDELPS2RAMIPIFK0PM0S4W5" 500 150 50 H I L BNN
+F3 "https://dammedia.osram.info/media/resource/hires/osram-dam-8602125/KW%20DELPS2.RA%20specified%20at%200.5%20mA_EN.pdf" 500 50 50 H I L BNN
+F4 "High Power LEDs - White TOPLED E 1608 2.6 V " 500 -50 50 H I L BNN "Description"
+F5 "0.7" 500 -150 50 H I L BNN "Height"
+F6 "720-KWDELPS2RAA7912" 500 -250 50 H I L BNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/KW-DELPS2.RA-MIPI-FK0PM0-S4W5?qs=XeJtXLiO41TkwAU8UqMAdQ%3D%3D" 500 -350 50 H I L BNN "Mouser Price/Stock"
+F8 "ams OSRAM" 500 -450 50 H I L BNN "Manufacturer_Name"
+F9 "KW DELPS2.RA-MIPI-FK0PM0-S4W5" 500 -550 50 H I L BNN "Manufacturer_Part_Number"
+DRAW
+X ~ 1 0 0 100 R 50 50 0 0 P
+X ~ 2 600 0 100 L 50 50 0 0 P
+P 2 0 1 6 200 100 200 -100 N
+P 2 0 1 6 250 100 150 200 N
+P 2 0 1 6 350 100 250 200 N
+P 2 0 1 6 100 0 200 0 N
+P 2 0 1 6 400 0 500 0 N
+P 4 0 1 10 200 0 400 100 400 -100 200 0 F
+P 4 0 1 10 210 170 180 140 150 200 210 170 F
+P 4 0 1 10 310 170 280 140 250 200 310 170 F
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model LMC555CMX
+#/265449/120545/2.50/8/3/Integrated Circuit
+DEF LMC555CMX IC 0 30 Y Y 1 F N
+F0 "IC" 1750 300 50 H V L CNN
+F1 "LMC555CMX" 1750 200 50 H V L CNN
+F2 "SOIC127P600X175-8N" 1750 100 50 H I L CNN
+F3 "https://www.ti.com/lit/ds/symlink/lmc555.pdf?ts=1600257952630&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fdocs%252Funiversalsearch.tsp%253FsearchTerm%253DLMC555CMX" 1750 0 50 H I L CNN
+F4 "Standard Timer Single -40C 85C 8-Pin SOIC T/R" 1750 -100 50 H I L CNN "Description"
+F5 "1.75" 1750 -200 50 H I L CNN "Height"
+F6 "926-LMC555CMX" 1750 -300 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LMC555CMX?qs=QbsRYf82W3Ha3wYaSJZP9Q%3D%3D" 1750 -400 50 H I L CNN "Mouser Price/Stock"
+F8 "Texas Instruments" 1750 -500 50 H I L CNN "Manufacturer_Name"
+F9 "LMC555CMX" 1750 -600 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X GND 1 0 0 200 R 50 50 0 0 P
+X ~TRIGGER 2 0 -100 200 R 50 50 0 0 P
+X OUTPUT 3 0 -200 200 R 50 50 0 0 P
+X ~RESET 4 0 -300 200 R 50 50 0 0 P
+X V_+ 8 1900 0 200 L 50 50 0 0 P
+X DISCHARGE 7 1900 -100 200 L 50 50 0 0 P
+X THRESHOLD 6 1900 -200 200 L 50 50 0 0 P
+X CONTROL_VOLTAGE 5 1900 -300 200 L 50 50 0 0 P
+P 5 0 1 6 200 100 1700 100 1700 -400 200 -400 200 100 N
+ENDDRAW
+ENDDEF
+#
+#SamacSys ECAD Model PMEG3010ER
+#/235423/120545/2.50/2/4/Diode
+DEF PMEG3010ER D 0 30 Y Y 1 F N
+F0 "D" 450 200 50 H V L CNN
+F1 "PMEG3010ER" 450 100 50 H V L CNN
+F2 "SODFL3517X110N" 450 0 50 H I L CNN
+F3 "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-NXP/DSANXP010004875.pdf" 450 -100 50 H I L CNN
+F4 "Diode, NXP, PMEG3010ER NXP PMEG3010ER, SMT Schottky Diode, 30V 1A, 2-Pin SOD-123" 450 -200 50 H I L CNN "Description"
+F5 "1.1" 450 -300 50 H I L CNN "Height"
+F6 "N/A" 450 -400 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/Nexperia/PMEG3010ER?qs=vHuUswq2%252BswA%252BkrsHFmQzA%3D%3D" 450 -500 50 H I L CNN "Mouser Price/Stock"
+F8 "Nexperia" 450 -600 50 H I L CNN "Manufacturer_Name"
+F9 "PMEG3010ER" 450 -700 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X ~ 1 0 0 100 R 50 50 0 0 P
+X ~ 2 600 0 100 L 50 50 0 0 P
+P 2 0 1 6 200 100 200 -100 N
+P 2 0 1 6 100 0 200 0 N
+P 2 0 1 6 400 0 500 0 N
+P 4 0 1 10 200 0 400 100 400 -100 200 0 F
+ENDDRAW
+ENDDEF
+#
+#End Library

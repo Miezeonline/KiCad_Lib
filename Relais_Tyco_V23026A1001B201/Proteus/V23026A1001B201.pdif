@@ -1,0 +1,227 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "V23026A1001B201"
+   (description "RELAY P1 5V CC SPDT PCB Mount Non-Latching Relay Through Hole, 5V dc")
+   (family "ANA")
+   (package "DIPS508W51P508L1300H710Q6P")
+   (attribute "Datasheet Link" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/5d0f8ff9865e7781bf7896c6b4b102e5.pdf")
+   (attribute "Mouser Part Number" "655-V23026A1001B201")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity-PB/V23026A1001B201?qs=7QomnyYyMCLLeJuvYnUflQ%3D%3D")
+   (attribute "Manufacturer_Name" "TE Connectivity")
+   (attribute "Manufacturer_Part_Number" "V23026A1001B201")
+   (gate
+    (symbol "V23026A1001B201")
+    (pin "1" 1 PS)
+    (pin "3" 3 PS)
+    (pin "5" 5 PS)
+    (pin "6" 6 PS)
+    (pin "8" 8 PS)
+    (pin "10" 10 PS)
+   )
+  )
+  (symbol "V23026A1001B201"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 700 100) (pt 700 -300) (pt 200 -300) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 900 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "DIPS508W51P508L1300H710Q6P"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.001)
+     (path
+      (closed true)
+      (pt -3.81 -6.5)
+      (pt 3.81 -6.5)
+      (pt 3.81 6.5)
+      (pt -3.81 6.5)
+      (pt -3.81 -6.5))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (circle
+      (pt -1.515 5.08) (pt -0.515 5.08)
+     )
+    )
+   )
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -3.315 4.305)
+      (pt -3.315 5.855)
+      (pt -1.765 5.855)
+      (pt -1.765 4.305)
+      (pt -3.315 4.305))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (circle
+      (pt -3.315 0) (pt -1.765 0)
+     )
+    )
+   )
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (circle
+      (pt -3.315 -5.08) (pt -1.765 -5.08)
+     )
+    )
+   )
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (circle
+      (pt 1.765 -5.08) (pt 3.315 -5.08)
+     )
+    )
+   )
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (circle
+      (pt 1.765 0) (pt 3.315 0)
+     )
+    )
+   )
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (circle
+      (pt 1.765 5.08) (pt 3.315 5.08)
+     )
+    )
+   )
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -3.81 -6.5)
+      (pt 3.81 -6.5)
+      (pt 3.81 6.5)
+      (pt -3.81 6.5)
+      (pt -3.81 -6.5))))
+   (layer TSLK
+    (graphic
+     (stroke 0.5)
+     (circle
+      (pt -1.215 5.08) (pt -0.715 5.08)
+     )
+    )
+   )
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -3.9 -6.5)
+      (pt 3.9 -6.5)
+      (pt 3.9 6.5)
+      (pt -3.9 6.5)
+      (pt -3.9 -6.5))))
+   (layer TSLK
+    (graphic
+     (stroke 0.25)
+     (circle
+      (pt -4.525 5.08) (pt -4.275 5.08)
+     )
+    )
+   )
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -4.06 -6.75)
+      (pt 4.06 -6.75)
+      (pt 4.06 6.75)
+      (pt -4.06 6.75)
+      (pt -4.06 -6.75))))
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (circle
+      (pt -0.35 0) (pt 0.35 0)
+     )
+    )
+   )
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed false)
+      (pt 0 -0.5)
+      (pt 0 0.5))))
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed false)
+      (pt -0.5 0)
+      (pt 0.5 0))))
+   (leg 1 (pt -2.54 5.08) (padstack 1))
+   (leg 3 (pt -2.54 0) (padstack 0))
+   (leg 5 (pt -2.54 -5.08) (padstack 0))
+   (leg 6 (pt 2.54 -5.08) (padstack 0))
+   (leg 8 (pt 2.54 0) (padstack 0))
+   (leg 10 (pt 2.54 5.08) (padstack 0))
+   (padstack 0
+    (hole 1.1)
+    (plated true)
+    (pad (layer TCOP) (round 1.65))
+    (pad (layer INNER) (round 1.6))
+   )
+   (padstack 1
+    (hole 1.1)
+    (plated true)
+    (pad (layer TCOP) (square 1.65))
+    (pad (layer INNER) (round 1.6))
+   )
+  )
+ )
+)

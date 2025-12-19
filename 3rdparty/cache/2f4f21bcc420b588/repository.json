@@ -1,0 +1,19 @@
+{
+    "maintainer": {
+        "contact": {
+            "twitter": "@bouni2016"
+        },
+        "name": "Bouni"
+    },
+    "name": "Bouni's KiCad repository",
+    "packages": {
+        "sha256": "962508f4ada1a67d3fc5f81fea1deddd175ac2492bf7798559bbf5a5086a4b6a",
+        "update_timestamp": 1646892693,
+        "url": "https://raw.githubusercontent.com/Bouni/bouni-kicad-repository/main/packages.json"
+    },
+    "resources": {
+        "sha256": "7e035e43f934b74adc440889c0df06aa227dbd6febab162b245b72f2a80eb985",
+        "update_timestamp": 1639033380,
+        "url": "https://github.com/Bouni/bouni-kicad-repository/raw/main/resources.zip"
+    }
+}

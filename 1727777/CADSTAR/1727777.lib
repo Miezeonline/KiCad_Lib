@@ -1,0 +1,17 @@
+.1727777 :1 ;PCB Terminal Block 1727777
+"1727777"
+*STM J
+*NGS
+*PNM 1=A1 2=A2 3=A3 4=A4 5=A5 6=A6 7=B1 8=B2 9=B3 10=B4 11=B5 12=B6 13=C1 14=C2 15=C3 16=C4 17=C5 18=C6
+*PLB 1="A1" 2="A2" 3="A3" 4="A4" 5="A5" 6="A6" 7="B1" 8="B2" 9="B3" 10="B4" 11="B5" 12="B6" 13="C1" 14="C2" 15="C3" 16="C4" 17="C5" 18="C6"
+*MXP 18
+*DFN 1727777
+~!Mouser Part Number (651-1727777)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Phoenix-Contact/1727777?qs=5SfROSHwb7D7RWrpV7II6Q%3D%3D)
+~!Manufacturer_Name (Phoenix Contact)
+~!Manufacturer_Part_Number (1727777)
+~!Link Datasheet (https://www.phoenixcontact.com/online/portal/us/pxc/product_detail_page/!ut/p/z1/3VdZj9owEP4r7ANvNbZzOEmlPnCpLLvQsIQuyUsUOwa5m6tJgC2_vg7HtqAWHlaoaqKRYk9mvjmcL8pAD86hlwRrsQxKkSZBJPeuR3yn4_T7tkLwl4neQfc9vdt_1J7wYKzAr9CDXhlQ6OJqFQmaB_kP6K4KnlSKTITykaEY8qr26c)
+~!Height (24.1mm)
+~!3D_Model (1727777)
+"1727777"
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 13.1!U 14.1!U 15.1!U 16.1!U 17.1!U 18.1!U 

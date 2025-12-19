@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--/193446/120545/2.49/6/3/Integrated Circuit/-->
+<quadcept_library>
+  <setting unit="mil" />
+  <textstyle name="Default" height="47.244094488189" strokewidth="7.8740157480315" charwidth="47.244094488189" />
+  <textstyle name="Dimension" height="19.6850393700787" strokewidth="0" charwidth="19.6850393700787" />
+  <textstyle name="H127W0635TH00762" height="50" strokewidth="3" charwidth="25" />
+  <textstyle name="H15W15TH02" height="59.0551181102362" strokewidth="7.8740157480315" charwidth="59.0551181102362" />
+  <padstyle name="c165_h110" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="43.307086614173">
+    <padshape layer="TOP" shape="round" width="64.960629921259" height="64.960629921259" />
+    <padshape layer="TOP_SOLDER_MASK" shape="round" width="72.83464566929" height="72.83464566929" />
+    <padshape layer="INNER" shape="round" width="64.960629921259" height="64.960629921259" />
+    <padshape layer="BOTTOM" shape="RT" width="62.992125984251" height="64.960629921259" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="RT" width="70.866141732283" height="72.83464566929" />
+  </padstyle>
+  <padstyle name="s165_h110" surface="False" plated="True" isvia="False" nopaste="True" nomask="True" complex="False" holesize="43.307086614173">
+    <padshape layer="TOP" shape="square" width="64.960629921259" height="64.960629921259" />
+    <padshape layer="TOP_SOLDER_MASK" shape="square" width="72.83464566929" height="72.83464566929" />
+    <padshape layer="INNER" shape="round" width="64.960629921259" height="64.960629921259" />
+    <padshape layer="BOTTOM" shape="RT" width="62.992125984251" height="64.960629921259" />
+    <padshape layer="BOTTOM_SOLDER_MASK" shape="RT" width="70.866141732283" height="72.83464566929" />
+  </padstyle>
+  <footprint name="DIPS508W51P508L1300H710Q6P" originx="0" originy="0" pickpointx="0" pickpointy="0">
+    <pcbpin number="1" name="1" style="s165_h110" originx="-99.999999999999" originy="200" rotation="90" />
+    <pcbpin number="2" name="3" style="c165_h110" originx="-99.999999999999" originy="0" rotation="90" />
+    <pcbpin number="3" name="5" style="c165_h110" originx="-99.999999999999" originy="-200" rotation="90" />
+    <pcbpin number="4" name="6" style="c165_h110" originx="99.999999999999" originy="-200" rotation="90" />
+    <pcbpin number="5" name="8" style="c165_h110" originx="99.999999999999" originy="0" rotation="90" />
+    <pcbpin number="6" name="10" style="c165_h110" originx="99.999999999999" originy="200" rotation="90" />
+    <line layer="TOP_PLACE_BOUND" originx="-150" originy="-255.90551181102" endx="150" endy="-255.90551181102" width="0.039370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="150" originy="-255.90551181102" endx="150" endy="255.90551181102" width="0.039370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="150" originy="255.90551181102" endx="-150" endy="255.90551181102" width="0.039370078740157" />
+    <line layer="TOP_PLACE_BOUND" originx="-150" originy="255.90551181102" endx="-150" endy="-255.90551181102" width="0.039370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="-39.960629921259" originy="200" startangle="180" sweepangle="180" radius="19.685039370078" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="-39.960629921259" originy="200" startangle="180" sweepangle="-180" radius="19.685039370078" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-130.51181102362" originy="169.48818897638" endx="-130.51181102362" endy="230.51181102362" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-130.51181102362" originy="230.51181102362" endx="-69.488188976377" endy="230.51181102362" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-69.488188976377" originy="230.51181102362" endx="-69.488188976377" endy="169.48818897638" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-69.488188976377" originy="169.48818897638" endx="-130.51181102362" endy="169.48818897638" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="-99.999999999999" originy="0" startangle="180" sweepangle="180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="-99.999999999999" originy="0" startangle="180" sweepangle="-180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="-99.999999999999" originy="-200" startangle="180" sweepangle="180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="-99.999999999999" originy="-200" startangle="180" sweepangle="-180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="99.999999999999" originy="-200" startangle="180" sweepangle="180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="99.999999999999" originy="-200" startangle="180" sweepangle="-180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="99.999999999999" originy="0" startangle="180" sweepangle="180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="99.999999999999" originy="0" startangle="180" sweepangle="-180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="99.999999999999" originy="200" startangle="180" sweepangle="180" radius="30.511811023622" width="3.9370078740157" />
+    <arc layer="TOP_ASSEMBLY" originx="99.999999999999" originy="200" startangle="180" sweepangle="-180" radius="30.511811023622" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-150" originy="-255.90551181102" endx="150" endy="-255.90551181102" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="150" originy="-255.90551181102" endx="150" endy="255.90551181102" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="150" originy="255.90551181102" endx="-150" endy="255.90551181102" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-150" originy="255.90551181102" endx="-150" endy="-255.90551181102" width="3.9370078740157" />
+    <arc layer="TOP_SILKSCREEN" originx="-37.992125984252" originy="200" startangle="180" sweepangle="180" radius="9.8425196850393" width="19.685039370078" />
+    <arc layer="TOP_SILKSCREEN" originx="-37.992125984252" originy="200" startangle="180" sweepangle="-180" radius="9.8425196850393" width="19.685039370078" />
+    <line layer="TOP_SILKSCREEN" originx="-153.54330708661" originy="-255.90551181102" endx="153.54330708661" endy="-255.90551181102" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="153.54330708661" originy="-255.90551181102" endx="153.54330708661" endy="255.90551181102" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="153.54330708661" originy="255.90551181102" endx="-153.54330708661" endy="255.90551181102" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="-153.54330708661" originy="255.90551181102" endx="-153.54330708661" endy="-255.90551181102" width="7.8740157480314" />
+    <arc layer="TOP_SILKSCREEN" originx="-173.22834645669" originy="200" startangle="180" sweepangle="180" radius="4.9212598425196" width="9.8425196850392" />
+    <arc layer="TOP_SILKSCREEN" originx="-173.22834645669" originy="200" startangle="180" sweepangle="-180" radius="4.9212598425196" width="9.8425196850392" />
+    <line layer="TOP_PLACE_BOUND" originx="-159.84251968504" originy="-265.74803149606" endx="159.84251968504" endy="-265.74803149606" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="159.84251968504" originy="-265.74803149606" endx="159.84251968504" endy="265.74803149606" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="159.84251968504" originy="265.74803149606" endx="-159.84251968504" endy="265.74803149606" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="-159.84251968504" originy="265.74803149606" endx="-159.84251968504" endy="-265.74803149606" width="1.9685039370079" />
+    <arc layer="TOP_PLACE_BOUND" originx="-13.779527559055" originy="0" startangle="180" sweepangle="180" radius="0" width="1.9685039370079" />
+    <arc layer="TOP_PLACE_BOUND" originx="-13.779527559055" originy="0" startangle="180" sweepangle="-180" radius="0" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="0" originy="-19.685039370078" endx="0" endy="19.685039370078" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="-19.685039370078" originy="0" endx="19.685039370078" endy="0" width="1.9685039370079" />
+  </footprint>
+  <symbol name="V23026A1001B201" originx="0" originy="0">
+    <line originx="200" originy="100" endx="700" endy="100" width="0" />
+    <line originx="700" originy="-300" endx="700" endy="100" width="0" />
+    <line originx="700" originy="-300" endx="200" endy="-300" width="0" />
+    <line originx="200" originy="100" endx="200" endy="-300" width="0" />
+    <sympin number="1" originx="200" originy="0" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="0" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="1" />
+      <text name="pindes" originx="140" originy="20" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="1" />
+    </sympin>
+    <sympin number="3" originx="200" originy="-100" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-100" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="3" />
+      <text name="pindes" originx="140" originy="-80" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="3" />
+    </sympin>
+    <sympin number="5" originx="200" originy="-200" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="5" />
+      <text name="pindes" originx="140" originy="-180" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="5" />
+    </sympin>
+    <sympin number="6" originx="700" originy="-200" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="670" originy="-200" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="6" />
+      <text name="pindes" originx="760" originy="-180" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="6" />
+    </sympin>
+    <sympin number="8" originx="700" originy="-100" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="670" originy="-100" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="8" />
+      <text name="pindes" originx="760" originy="-80" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="8" />
+    </sympin>
+    <sympin number="10" originx="700" originy="0" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="670" originy="0" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="10" />
+      <text name="pindes" originx="760" originy="20" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="10" />
+    </sympin>
+  </symbol>
+  <component name="V23026A1001B201" designatorprefix="IC" height="0" footprint="DIPS508W51P508L1300H710Q6P">
+    <comppin designator="1" sympin="1" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="1" />
+    <comppin designator="3" sympin="3" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="3" />
+    <comppin designator="5" sympin="5" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="5" />
+    <comppin designator="6" sympin="6" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="6" />
+    <comppin designator="8" sympin="8" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="8" />
+    <comppin designator="10" sympin="10" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="10" />
+    <attached_symbol gate="1" name="V23026A1001B201" />
+    <pinmap designator="1" footprintpin="1" />
+    <pinmap designator="3" footprintpin="2" />
+    <pinmap designator="5" footprintpin="3" />
+    <pinmap designator="6" footprintpin="4" />
+    <pinmap designator="8" footprintpin="5" />
+    <pinmap designator="10" footprintpin="6" />
+    <text name="Datasheet" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/5d0f8ff9865e7781bf7896c6b4b102e5.pdf" />
+    <text name="Description" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="RELAY P1 5V CC SPDT PCB Mount Non-Latching Relay Through Hole, 5V dc" />
+    <text name="Mouser Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="655-V23026A1001B201" />
+    <text name="Mouser Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.mouser.co.uk/ProductDetail/TE-Connectivity-PB/V23026A1001B201?qs=7QomnyYyMCLLeJuvYnUflQ%3D%3D" />
+    <text name="Manufacturer_Name" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="TE Connectivity" />
+    <text name="Manufacturer_Part_Number" originx="750" originy="200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="V23026A1001B201" />
+  </component>
+</quadcept_library>

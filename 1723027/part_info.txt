@@ -1,0 +1,9 @@
+Manufacturer=Phoenix Contact
+PartNumber=1723027
+PartCategory=Connector
+PackageCategory=Other
+PinCount=9
+Version=1.3
+Released=2021-06-14 09:55:42
+Downloaded=2022-01-03 20:29:16
+3D=Y

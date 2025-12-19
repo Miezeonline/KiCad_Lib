@@ -1,0 +1,16 @@
+.74AHCT1G32DCKR :1 ;Texas Instruments 74AHCT1G32DCKR, OR 2 Input OR, 4.5  5.5 V, 5-Pin SC-70
+SOT65P210X110-5N
+*STM IC
+*NGS
+*PLB 1="A" 2="B" 3="GND" 4="Y" 5="VCC"
+*MXP 5
+*DFN 74AHCT1G32DCKR
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (74AHCT1G32DCKR)
+~!Link Datasheet (http://www.ti.com/lit/ds/symlink/sn74ahct1g32.pdf?ts=1588317686012)
+~!Height (1.1mm)
+~!3D_Model (74AHCT1G32DCKR)
+"74AHCT1G32DCKR"
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 

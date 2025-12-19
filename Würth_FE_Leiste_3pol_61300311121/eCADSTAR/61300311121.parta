@@ -1,0 +1,70 @@
+(Japanese_coding: sjis)
+(function "ECS_649754"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2017-02-23-03:05:55)
+    (utime 2020-12-23-13:27:46)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+        (port "3" (symbPinId 3) (portType INOUT))
+    )
+    (property "symbolName" "61300311121")
+)
+
+
+(pinAssign "ECS_649754"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2017-02-23-03:05:55)
+    (utime 2020-12-23-13:27:46)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+        (port "3" (symbPinId 3) (portName "3") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_649754")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+                (port "3" (match "3"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "61300311121")
+)
+
+
+(part "61300311121"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2017-02-23-03:05:55)
+    (utime 2020-12-23-13:27:46)
+    (packageRef "61300311121")
+    (pinAssignRef "ECS_649754")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+        (port "3" (symbPinId 3) (portName "3") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "YES")
+    (property "refDesPrefix" "J")
+    (property "description" "HEADER 3 POSITION 2.54MM 0.100\" VERTICLE UNSHROUDED BREAKAWAY THROUGH-HOLE")
+    (property "Mouser_Part_Number" "710-61300311121")
+    (property "Mouser_Price/Stock" "https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/61300311121?qs=PhR8RmCirEYxRWFJzNKsUw%3D%3D")
+    (property "Manufacturer_Name" "Wurth Elektronik")
+    (property "Manufacturer_Part_Number" "61300311121")
+    (property "Datasheet_Link" "http://katalog.we-online.de/em/datasheet/6130xx11121.pdf")
+    (property "compAreaTopHeight" 8.69)
+)
+
+
